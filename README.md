@@ -50,7 +50,7 @@ Hey there! I'm Emir, and I build **web platforms 🌐, applications 📱, bots �
 
 ### 🌱 Currently Working On:
 - Developing AI automations and business agents via Code and Low-Code solutions.
-- Launching the IT startup [Aetheria ML](https://aetheriaml.vercel.app).
+- Launching the IT startup [Aetheria ML](https://aetheriaml.com).
 
 ### 🚀 My Approach:
 Every project is a unique opportunity to introduce something new. I combine creative vision with structural discipline to find original solutions for complex challenges, writing reliable, secure code that gets the job done. Ultimately, my clients save time and money.
@@ -120,7 +120,7 @@ Every project is a unique opportunity to introduce something new. I combine crea
 
 ### 🌱 Сейчас работаю над:
 - Созданием AI-автоматизаций и агентов для бизнеса через Code и Low-Code решения.
-- Запуском IT-стартапа [Aetheria ML](https://aetheriaml.vercel.app).
+- Запуском IT-стартапа [Aetheria ML](https://aetheriaml.com).
 
 ### 🚀 Мой подход:
 Каждый проект — это уникальная возможность привнести что-то новое. Я использую креативный взгляд вместе со структурностью, чтобы находить оригинальные решения сложных задач и пишу код, который надёжно и безопасно выполняет свои задачи. А компании благодаря мне экономят деньги и время сотрудников.
